@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sepolia Token Sale</title>
+    <style>
+        body { background: #111; color: white; font-family: Arial; padding: 30px; }
+        button, input { padding: 10px; font-size: 16px; margin-top: 10px; }
+        #address, #ethBalance, #balance { margin: 10px 0; font-size: 18px; }
+    </style>
+</head>
+<body>
+
+<h1>Buy My Token on Sepolia</h1>
+
+<button id="connectButton">Connect Wallet</button>
+<p id="address">Wallet: -</p>
+<p id="ethBalance">ETH Balance: -</p>
+<p id="balance">Token Balance: -</p>
+
+<input id="ethAmount" type="number" placeholder="ETH amount" step="0.001" />
+<button id="buyButton">Buy Tokens</button>
+
+<!-- Правильный ethers.js для браузера -->
+<script src="https://cdn.jsdelivr.net/npm/ethers@5.7.2/dist/ethers.umd.min.js" type="application/javascript"></script>
+<script src="./script.js"></script>
+</body>
+</html>
